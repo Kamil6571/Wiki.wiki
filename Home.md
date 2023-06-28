@@ -1,6 +1,6 @@
-# Witaj w mojej Wiki
+#  Intro til praktikperiode 3 
 
-## Sekcja 1
+## Studieteknik
 
 Limiting Technology-Based Distractions
 When it comes to technology, probably the worst distraction you face is the 
