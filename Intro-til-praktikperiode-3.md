@@ -1,4 +1,4 @@
-#  Intro til praktikperiode 3 
+#  Ressourcer
 
 ## Studieteknik
 
