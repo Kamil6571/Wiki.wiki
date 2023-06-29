@@ -1,6 +1,5 @@
-#  Ressourcer
-
-## Studieteknik
+#  Studieteknik
+## 
 
 Limiting Technology-Based Distractions
 When it comes to technology, probably the worst distraction you face is the 
