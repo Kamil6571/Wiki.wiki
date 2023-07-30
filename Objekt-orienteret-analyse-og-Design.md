@@ -25,3 +25,6 @@ Deltagerne lærer at lave færdige klasser, der kommunikerer med databasen og ka
 
 ## Udvidelse af viden om C#:
 Dette kursus vil udvide din viden om C#-sproget og dets avancerede funktioner, så du kan programmere mere effektivt.
+
+## Første opgave
+den første opgave skulle vi lave en konsol, hvor dyr ville blive vist og tildele farver til dem, hvis dyret var blåt, skulle konsollen give os besked og isolere dyret fra resten
