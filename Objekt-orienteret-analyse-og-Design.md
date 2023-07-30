@@ -1,6 +1,6 @@
 ### Objekt orienteret analyse og Design
 
-## dette fag arbejdede vi og lærte database og c # at kende, opgaver med C # kan jeg godt lide, fordi de ser ud til at være de mest forståelige, her er en lille introduktion:
+## dette fag arbejdede vi og lærte database og C# at kende, opgaver med C# kan jeg godt lide, fordi de ser ud til at være de mest forståelige, her er en lille introduktion:
 
 ## Objektorienteret programmering (OOP) og C#:
 Deltagerne vil lære at programmere i OOP-paradigmet, som fokuserer på at skabe klasser og objekter. C# er et programmeringssprog, der gør det muligt at bruge OOP effektivt.
