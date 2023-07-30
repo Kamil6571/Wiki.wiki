@@ -31,3 +31,8 @@ den første opgave skulle vi lave en konsol, hvor dyr ville blive vist og tildel
 
 ## Anden opgave
 Den næste opgave var enkel, vi skulle lave en C# kode, der ville vise os alle disse muligheder: fornavn, efternavn, adresse, postnr og by
+opgavebeskrivelse :Opret klassen Person i seperat fil
+
+variable fornavn, efternavn, adresse, postnr og by
+
+opret den ikke statiske metode skrivPerson, der kan kaldes fra instans af objektet og skriver navn og adresse pænt ud på skærmen.
