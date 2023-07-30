@@ -1,0 +1,1 @@
+# Netværk - i dette fag lærte vi lidt om ip, routere og fysiske switches, vi kombinerede det med programmering. arbejder i en 2-personers gruppe, når den ene skulle administrere routeren og den anden switcher, skulle vi indstille vores ip, så vi kunne pinge hinanden.
