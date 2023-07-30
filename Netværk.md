@@ -4,12 +4,16 @@
 ## første opgave
 den første opgave for at bestå var at oprette en hjemmeside med II'er, FTP-server, vi skulle kalibrere den, så vi ved at indtaste ip'en i browseren kunne indtaste den, dette var beskrivelsen af ​​opgaven, som vi havde en uge til
 
-Brug vores fælles chat program fra socketprogrammering
+Opret et website på IIS’en
 
-Lav en bruger i klienten som kan vælge navn og farve. Sørg for at serveren kan vise navn og farve.
+Tilføj en FTP-server til websitet og opret en FTP bruger
 
-evt. lav en adresse liste over flere servere som kan vælges i starten på klienten.
+Lav en database med et enkelt table og ikke for mange kolonner.
 
-evt. sikre systemet med en TTL og timeout på forbindelserne.
+Opret en Blazor App, som kan hente og oprette fra databasen.
 
-evt. kunne sende til flere servere samtidigt.
+Tilføj evt. funktioner for at slette og opdatere fra databasen.
+
+Style evt. sitet.
+
+## anden opgave
