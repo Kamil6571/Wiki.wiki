@@ -17,3 +17,14 @@ Tilføj evt. funktioner for at slette og opdatere fra databasen.
 Style evt. sitet.
 
 ## anden opgave
+i den næste uge fik vi endnu en opgave relateret til at oprette en klient, hvor vi vil kunne se navn og farve, listen over alle skulle også vises i applikationen
+
+Brug vores fælles chat program fra socketprogrammering
+
+Lav en bruger i klienten som kan vælge navn og farve. Sørg for at serveren kan vise navn og farve.
+
+evt. lav en adresse liste over flere servere som kan vælges i starten på klienten.
+
+evt. sikre systemet med en TTL og timeout på forbindelserne.
+
+evt. kunne sende til flere servere samtidigt.
