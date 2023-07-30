@@ -1,4 +1,4 @@
-## Videnskabens teknologi - indledende lektion
+## Studieteknik - indledende lektion
 Velkommen til introduktionskurser for teknologistuderende! I disse lektioner vil vi diskutere, hvad der kendetegner gode studie- og gruppearbejdsvaner. Her er en oversigt over, hvad vi vil dække:
 
 ### Hvad er studieteknologi?
