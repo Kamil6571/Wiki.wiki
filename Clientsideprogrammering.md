@@ -1,6 +1,9 @@
 ## introduktion
 dette fag havde vi nok kun én opgave, at lave en hjemmeside ved hjælp af visual studio
 
+## Cel projektu: 
+Celem tego projektu było stworzenie atrakcyjnej i funkcjonalnej strony internetowej dla zespołu muzycznego, która mogłaby służyć jako wizytówka zespołu, prezentować informacje o występach, członkach zespołu, muzyce i umożliwiać kontakt z fanami.
+
 ## Det første skridt
 Na początku nie wiedziałem za wiele o programowaniu, ale zacząłem uczyć się podstaw HTML, CSS i JavaScript. Zaprojektowałem prosty wygląd strony z banerem, zdjęciami zespołu i harmonijnymi kolorami.
 
