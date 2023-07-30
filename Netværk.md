@@ -28,3 +28,7 @@ evt. lav en adresse liste over flere servere som kan vælges i starten på klien
 evt. sikre systemet med en TTL og timeout på forbindelserne.
 
 evt. kunne sende til flere servere samtidigt.
+
+
+## Resume
+dette er ikke mit yndlingsfag, at lære af at arbejde med routere og switches er svært for mig, at sætte en FTP-server op var også svært, og jeg havde problemer med det, det forekommer mig, at du skal bruge meget mere tid på det for at kunne sige, at jeg forstår alle disse aktiviteter
