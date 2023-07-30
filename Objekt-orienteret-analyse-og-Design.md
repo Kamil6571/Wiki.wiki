@@ -28,3 +28,6 @@ Dette kursus vil udvide din viden om C#-sproget og dets avancerede funktioner, s
 
 ## Første opgave
 den første opgave skulle vi lave en konsol, hvor dyr ville blive vist og tildele farver til dem, hvis dyret var blåt, skulle konsollen give os besked og isolere dyret fra resten
+
+## Anden opgave
+Den næste opgave var enkel, vi skulle lave en C# kode, der ville vise os alle disse muligheder: fornavn, efternavn, adresse, postnr og by
