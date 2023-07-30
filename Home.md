@@ -1,42 +1,15 @@
-# Witaj w mojej Wiki
+Videnskabens teknologi - indledende lektion
+Velkommen til introduktionskurser for teknologistuderende! I disse lektioner vil vi diskutere, hvad der kendetegner gode studie- og gruppearbejdsvaner. Her er en oversigt over, hvad vi vil dække:
 
-## Sekcja 1
+Hvad er studieteknologi?
+Læringsteknologi handler om at bruge strategier og metoder til at forbedre læring og bedre forstå læringsmaterialet. Det handler ikke kun om at huske fakta, det handler om at forstå og anvende information på en meningsfuld måde.
 
-To jest przykładowa strona w wiki GitHub. Możesz tu umieścić różne informacje i instrukcje.
+Godt arbejde og teamwork
+For at få succes med dit studie er det vigtigt at have en arbejdsmetode, der passer til dig. Vi vil diskutere forskellige strategier til organisering af arbejdet og effektiv tidsstyring.
 
-### Podsekcja 1.1
 
-Możesz tworzyć podsekcje, aby organizować swoje treści.
+Diskussion om oplægget og arbejdet
+Hver præsentation vil blive efterfulgt af en diskussion, hvor vi deler vores tanker om præsentationen og giver konstruktiv feedback. Dette hjælper os med at forbedre vores evne til at kommunikere og præsentere vores arbejde.
 
-## Sekcja 2
-
-Możesz również dodawać listy:
-
-- Pierwszy element listy
-- Drugi element listy
-- Trzeci element listy
-
-## Sekcja 3
-
-Możesz również wstawiać obrazy:
-
-![Opis obrazu](ścieżka/do/obrazu.jpg)
-
-## Sekcja 4
-
-Możesz dodawać linki do innych stron, zarówno wewnętrznych, jak i zewnętrznych:
-
-- [Link do innej strony wiki](inne_strony_wiki.md)
-- [Link do zewnętrznej strony](http://www.example.com)
-
-## Sekcja 5
-
-Możesz formatować tekst, np. **pogrubienie**, *kursywa* lub `kod`.
-
-## Sekcja 6
-
-Możesz również cytować tekst:
-
-> To jest przykład cytatu.
-
-To tylko prosty przykład strony wiki. Możesz dostosować ją do swoich potrzeb, dodając więcej treści, sekcji i elementów. Pamiętaj, że to tylko zarys, a całą treść i formatowanie możesz dostosować według swoich preferencji.
+Refleksion over arbejdsprocessen
+Vi vil også bruge tid på at reflektere over arbejdsprocessen. Hvad fungerede godt? Hvad kan forbedres? Ved at reflektere over vores arbejde kan vi konstant forbedre vores lærings- og teamwork-vaner.
