@@ -20,5 +20,3 @@ Opret et ER-diagram (entity-relationship) baseret på dit databasedesign for at 
 ## Tilføjelse af forespørgsler (forespørgsler): 
 Jeg skal tilføje relevante forespørgsler til databasen, som en applikation skrevet i C# vil kunne kalde. Disse forespørgsler vil hjælpe brugeren med at se oplysninger om registrerede studerende og fag.
 
-## Test: 
-Når jeg er færdig med at bygge databasen, skal jeg teste den for at sikre, at den fungerer som forventet og opfylder alle TEC-krav.
