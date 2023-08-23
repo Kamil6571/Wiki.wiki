@@ -1,22 +1,17 @@
 ### Grundlæggende programmering. Niv. Rutineret
 
-## Start af arbejdet på "TypeGrouping"-grenen: 
-I det første trin vil jeg oprette en ny gren kaldet "TypeGrouping", som jeg vil arbejde med denne opgave på.
-
-## Array-implementering: 
-Dernæst vil jeg implementere de fire typer arrays, jeg så i de tidligere slides i min konsolapplikation. Jeg vil også udskrive den tredje værdi ved siden af ​​hver af disse arrays.
-
-## Visning af alle værdierne i arrays: 
-Efter implementering af arrays vil jeg udskrive alle værdierne i disse arrays.
-
-## Oprettelse af et 3D-array: 
-Jeg vil også forberede et 3D-array ved at tilføje endnu en dimension til 2D-arrayet, hvor jeg vil gemme de japanske og amerikanske motorcykelmærker.
-
-## Tilføjelse af et andet japansk bilmærke: 
-Dernæst vil jeg prøve at tilføje et andet japansk bilmærke, som er "Suzuki" til det forrige 2D-array. Jeg vil bemærke, at dette vil forårsage fejl, så jeg vil lede efter en løsning til at løse dette problem.
-
-## Fejlløsning: 
-For at løse fejlen med at tilføje "Suzuki"-mærket til 2D-arrayet, vil jeg bruge passende teknikker såsom dynamisk at øge størrelsen af ​​arrayet for at rumme de nye data.
-
-## Listeimplementering: 
-Det næste trin vil være at implementere de fire typer lister, jeg så på det forrige dias i min konsolapplikation. Jeg vil også udskrive den tredje værdi ud for hver af disse lister.
+## Målpinde
+Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem. (overordnet mål som punkt 1- 12 dækker.)
+1.Eleven kan vælge en hensigtsmæssig datatype til en opgave.
+2.Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.
+3.Eleven kan erklære og anvende simple metoder.
+4.Eleven kan diagrammere sit arbejde.
+5.Eleven kan benytte forskellige kontrolstrukturer.
+6.Eleven kan erklære og bruge variable samt konstanter.
+7.Eleven kan redegøre for brugen af kodekommentar.
+8.Eleven kan versionsstyre sit arbejde.
+9.Eleven kan benytte et debugging-værktøj.
+10.Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.
+11-Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+## Variabler
+Et variabel er en datatype som indeholder numre eller bogstaver. Der er også konstanter, men de kan ikke varierer. Nedenunder vil der står en liste af variabelt datatyper.
