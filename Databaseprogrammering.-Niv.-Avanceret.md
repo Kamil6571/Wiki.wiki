@@ -4,6 +4,10 @@ denne opgave skulle vi programmere diagrammet og brugerdatabasedata
 
 ## Opgave: 
 I dette fag havde vi om databaser og hvordan man kunne bruge dem til at bevare data. Den første opgave vi havde var at lave en database med navnene på eleverne i klassen, og de lærerer vi skulle have. Denne opgave arbejde vi så videre med ved at tilføje lærer og elev ID senere, som vi så puttede i en tabel.
+
+## SQL
+SQL (Structured query language) er et programmerings-sprog som bruges til at gemme og processere information i en database som gemmer information i tabel-form, med rows and columns. Man kan bruge SQL til at gemme, opdatere, fjerne eller søge informationen i databasen.
+
 ## Design af databasestrukturen: 
 Dernæst skal jeg designe databasestrukturen, der opfylder kravene. Jeg skal beslutte, hvilke tabeller der skal bruges, hvilke kolonner de vil indeholde, og hvilke nøgler der skal bruges til at identificere relationer mellem dataene.
 
