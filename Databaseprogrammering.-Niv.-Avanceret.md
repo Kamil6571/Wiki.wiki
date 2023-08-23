@@ -2,9 +2,8 @@
 
 denne opgave skulle vi programmere diagrammet og brugerdatabasedata
 
-## Forstå kravene: 
-Først skal jeg forstå præcis, hvad TEC forventer af mig. Jeg har brug for at vide, hvilke oplysninger der er nødvendige for at registrere elever til fag, hvilke relationer der er mellem forskellige data (f.eks. forholdet mellem fag og lærere), og hvilke funktioner der skal være tilgængelige for brugerne.
-
+## Opgave: 
+I dette fag havde vi om databaser og hvordan man kunne bruge dem til at bevare data. Den første opgave vi havde var at lave en database med navnene på eleverne i klassen, og de lærerer vi skulle have. Denne opgave arbejde vi så videre med ved at tilføje lærer og elev ID senere, som vi så puttede i en tabel.
 ## Design af databasestrukturen: 
 Dernæst skal jeg designe databasestrukturen, der opfylder kravene. Jeg skal beslutte, hvilke tabeller der skal bruges, hvilke kolonner de vil indeholde, og hvilke nøgler der skal bruges til at identificere relationer mellem dataene.
 
