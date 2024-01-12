@@ -21,11 +21,11 @@ Under de seneste netværksundervisninger havde jeg muligheden for at dykke ned i
 ## Tilslutning af kabler til Switch og Routere
 Det første trin i undervisningen var fysisk tilslutning af kabler til switcher og routere. Jeg blev fortrolig med forskellige typer kabler, såsom Ethernet, og korrekt tilslutning af dem til enhedernes porte. Der blev lagt vægt på korrekt sikring af forbindelser for at undgå problemer med løse forbindelser.
 
-Routerkonfiguration
+Router konfiguration
 
 ![konfiguracja](https://github.com/Kamil6571/Wiki/assets/118271721/6f4ed9e8-0f6c-4027-ab61-d8118cf40098)
 
-Switchkonfiguration 
+Switch konfiguration 
 
 ![switch](https://github.com/Kamil6571/Wiki/assets/118271721/0883f8bb-0ba9-4801-a760-d9681d4cf1bc)
 
