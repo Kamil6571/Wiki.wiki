@@ -24,5 +24,8 @@ Det første trin i undervisningen var fysisk tilslutning af kabler til switcher 
 ## IP-konfiguration
 En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker.
 
+## Arbejde med Cisco
+I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco, hvilket var en meget værdifuld oplevelse.
+
 
 
