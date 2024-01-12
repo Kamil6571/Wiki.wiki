@@ -84,5 +84,5 @@ I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco,
 - Regelmæssig gennemførelse af praktiske og teoretiske tests.
 - Systematisk repetition af materiale, især i områder, hvor der har været udfordringer.
 
-
+Anvendelse af en praktisk tilgang, såsom konfiguration af faktiske enheder eller simulering i emulatorsystemer, er afgørende for at opnå praktiske færdigheder, der er nødvendige i professionelle netværksmiljøer.
 
