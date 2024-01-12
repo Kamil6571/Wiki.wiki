@@ -27,10 +27,5 @@ En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af p
 ## Arbejde med Cisco
 I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco, hvilket var en meget værdifuld oplevelse.
 
-Router(config)# router rip
-Router(config-router)# version 2
-Router(config-router)# network 192.168.1.0
-Router(config-router)# network 10.0.0.0
-Router(config-router)# exit
 
 
