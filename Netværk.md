@@ -15,31 +15,14 @@
 13. Eleven kan konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.
 14. Eleven kan implementere NAT på en router.
 
-## Første opgave
-den første opgave for at bestå var at oprette en hjemmeside med II'er, FTP-server, vi skulle kalibrere den, så vi ved at indtaste ip'en i browseren kunne indtaste den, dette var beskrivelsen af ​​opgaven, som vi havde en uge til
+## Introduktion
+Under de seneste netværksundervisninger havde jeg muligheden for at dykke ned i de praktiske aspekter af arbejdet med fysiske switcher og routere. Her er en kort beskrivelse af, hvad jeg opnåede.
 
-Opret et website på IIS’en
+## Tilslutning af kabler til switch og routere
+Det første trin i undervisningen var fysisk tilslutning af kabler til switcher og routere. Jeg blev fortrolig med forskellige typer kabler, såsom Ethernet, og korrekt tilslutning af dem til enhedernes porte. Der blev lagt vægt på korrekt sikring af forbindelser for at undgå problemer med løse forbindelser.
 
-Tilføj en FTP-server til websitet og opret en FTP bruger
+## IP-konfiguration
+En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker.
 
-Lav en database med et enkelt table og ikke for mange kolonner.
 
-Opret en Blazor App, som kan hente og oprette fra databasen.
-
-Tilføj evt. funktioner for at slette og opdatere fra databasen.
-
-Style evt. sitet.
-
-## Anden opgave
-i den næste uge fik vi endnu en opgave relateret til at oprette en klient, hvor vi vil kunne se navn og farve, listen over alle skulle også vises i applikationen
-
-Brug vores fælles chat program fra socketprogrammering
-
-Lav en bruger i klienten som kan vælge navn og farve. Sørg for at serveren kan vise navn og farve.
-
-evt. lav en adresse liste over flere servere som kan vælges i starten på klienten.
-
-evt. sikre systemet med en TTL og timeout på forbindelserne.
-
-evt. kunne sende til flere servere samtidigt.
 
