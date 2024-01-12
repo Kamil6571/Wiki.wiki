@@ -45,6 +45,8 @@ PASSWORD
 
 ![password](https://github.com/Kamil6571/Wiki/assets/118271721/bf3e7da9-6bb3-42bb-a064-915b0f8dc082)
 
+Disse kommandoer viser den grundlæggende konfiguration for at sikre adgang til en Cisco-enhed ved hjælp af SSH og adgangskoder.
+
 
 ## IP-konfiguration
 En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker. 
