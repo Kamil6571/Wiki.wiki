@@ -35,6 +35,13 @@ Switchkonfiguration
 ![vlan2](https://github.com/Kamil6571/Wiki/assets/118271721/7ce9cd9e-f4d0-4806-80f9-7551e7fc7197)
 
 
+## SSH og passwords
+
+![ssh](https://github.com/Kamil6571/Wiki/assets/118271721/c9084137-4311-489a-8fd0-3ef5985592b3)
+
+![password](https://github.com/Kamil6571/Wiki/assets/118271721/bf3e7da9-6bb3-42bb-a064-915b0f8dc082)
+
+
 ## IP-konfiguration
 En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker. 
 
