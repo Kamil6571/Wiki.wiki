@@ -38,9 +38,11 @@ Switchkonfiguration
 ## SSH og passwords
 
 SSH
+
 ![ssh](https://github.com/Kamil6571/Wiki/assets/118271721/c9084137-4311-489a-8fd0-3ef5985592b3)
 
 PASSWORD
+
 ![password](https://github.com/Kamil6571/Wiki/assets/118271721/bf3e7da9-6bb3-42bb-a064-915b0f8dc082)
 
 
