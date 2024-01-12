@@ -1,4 +1,6 @@
 
+![image003](https://github.com/Kamil6571/Wiki/assets/118271721/71e02e99-fef4-416d-9044-855c832474fd)
+
 ## Målpinde
 1. Eleven kan selvstændigt eller i samarbejde med andre elever løse en arbejdsopgave omhandlende en routet netværksløsning.
 2. Eleven kan beregne hvilken vej trafikken vil tage igennem netværket, baseret på output fra routertabeller i IPv4 og/eller IPv6.
