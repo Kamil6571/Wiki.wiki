@@ -32,7 +32,17 @@ Det første trin i undervisningen var fysisk tilslutning af kabler til switcher 
 
 
 ## IP-konfiguration
-En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker.
+En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker. 
+
+## IPv4 Konfiguration
+
+![ipv4](https://github.com/Kamil6571/Wiki/assets/118271721/8a3e25cf-0524-45ec-874c-59e71bbab393)
+
+
+## IPv6 Konfiguration
+
+![ipv6](https://github.com/Kamil6571/Wiki/assets/118271721/1e2fa8a5-2ca6-4800-b6f3-e1dc98bd095f)
+
 
 ## Arbejde med Cisco
 I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco, hvilket var en meget værdifuld oplevelse.
