@@ -56,33 +56,33 @@ I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco,
 - Forståelse af Cisco-arkitekturen, herunder Cisco's lagdelte model.
 - Indsigt i Cisco-enheder såsom routere og switche samt i Cisco IOS-operativsystemet.
 2. Konfiguration af grundlæggende funktioner:
-Evnen til at konfigurere IP-adresser på grænseflader.
-Konfiguration af dynamiske routingprotokoller (f.eks. OSPF, EIGRP).
-Arbejde med VLAN'er og konfiguration af trunk-linke på switche.
+- Evnen til at konfigurere IP-adresser på grænseflader.
+- Konfiguration af dynamiske routingprotokoller (f.eks. OSPF, EIGRP).
+- Arbejde med VLAN'er og konfiguration af trunk-linke på switche.
 3. Sikkerhed:
-Forståelse af grundlæggende netværkssikkerhedsbegreber.
-Konfiguration af adgangskontrollister (ACL'er) og styring af dem.
-Anvendelse af funktioner som f.eks. SSH til at sikre adgangen.
+- Forståelse af grundlæggende netværkssikkerhedsbegreber.
+- Konfiguration af adgangskontrollister (ACL'er) og styring af dem.
+- Anvendelse af funktioner som f.eks. SSH til at sikre adgangen.
 4. IP-tjenester:
-Konfiguration og administration af DHCP.
-Implementering af NAT (Network Address Translation).
+- Konfiguration og administration af DHCP.
+- Implementering af NAT (Network Address Translation).
 5. Trådløse teknologier:
-Grundlæggende konfiguration og administration af trådløse netværk.
+- Grundlæggende konfiguration og administration af trådløse netværk.
 6. Overvågning og administration:
-Brug af værktøjer til overvågning og administration af netværket (f.eks. SNMP).
-Konfiguration af syslog.
+- Brug af værktøjer til overvågning og administration af netværket (f.eks. SNMP).
+- Konfiguration af syslog.
 7. Arbejde med routingprotokoller:
-Konfiguration og administration af dynamiske routingprotokoller.
-Analyse og fejlfinding af ruter.
+- Konfiguration og administration af dynamiske routingprotokoller.
+- Analyse og fejlfinding af ruter.
 8. Praktiske opgaver:
-Løsning af praktiske konfigurationsopgaver på Cisco-udstyr.
-Simulering af konfigurationsscenarier i netværkssimuleringsprogrammer (f.eks. Packet Tracer, GNS3).
+- Løsning af praktiske konfigurationsopgaver på Cisco-udstyr.
+- Simulering af konfigurationsscenarier i netværkssimuleringsprogrammer (f.eks. Packet Tracer, GNS3).
 9. Forståelse af eksamenspecifikke emner:
-Læsning af detaljerne vedrørende den specifikke Cisco-eksamen og forståelse af de evaluerede områder.
-Brug af tilgængelige uddannelsesmaterialer og selvstudium.
+- Læsning af detaljerne vedrørende den specifikke Cisco-eksamen og forståelse af de evaluerede områder.
+- Brug af tilgængelige uddannelsesmaterialer og selvstudium.
 10. Test og repetition:
-Regelmæssig gennemførelse af praktiske og teoretiske tests.
-Systematisk repetition af materiale, især i områder, hvor der har været udfordringer.
+- Regelmæssig gennemførelse af praktiske og teoretiske tests.
+- Systematisk repetition af materiale, især i områder, hvor der har været udfordringer.
 
 
 
