@@ -9,3 +9,20 @@
 6. Eleven kan designe en simpel domænemodel baseret på best practice.
 7. Eleven kan redegøre for betydningen af løs kobling og afhængigheder mellem moduler. 
 
+```csharp
+ static void GrajHistorie()
+    {
+        Zagadka[] zagadki = InicjalizujZagadki();
+
+        foreach (var zagadka in zagadki)
+        {
+            WyswietlPodkreslonaHistorie(zagadka.Pytanie);
+            GrajZagadke(zagadka);
+        }
+
+        Console.WriteLine("Gratulacje! Zakończyłeś wszystkie zagadki.");
+
+        Console.ReadLine();
+        WyswietlDekoracyjneMenuGlowne(); 
+```
+
