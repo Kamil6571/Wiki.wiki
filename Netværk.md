@@ -1,4 +1,3 @@
-### Netværk 
 
 ## Målpinde
 1. Eleven kan selvstændigt eller i samarbejde med andre elever løse en arbejdsopgave omhandlende en routet netværksløsning.
