@@ -15,8 +15,6 @@
 13. Eleven kan konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.
 14. Eleven kan implementere NAT på en router.
 
- i dette fag lærte vi lidt om ip, routere og fysiske switches, vi kombinerede det med programmering. arbejder i en 2-personers gruppe, når den ene skulle administrere routeren og den anden switcher, skulle vi indstille vores ip, så vi kunne pinge hinanden.
-
 ## Første opgave
 den første opgave for at bestå var at oprette en hjemmeside med II'er, FTP-server, vi skulle kalibrere den, så vi ved at indtaste ip'en i browseren kunne indtaste den, dette var beskrivelsen af ​​opgaven, som vi havde en uge til
 
