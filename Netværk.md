@@ -27,6 +27,5 @@ En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af p
 ## Arbejde med Cisco
 I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco, hvilket var en meget værdifuld oplevelse.
 
-> [!tutaj]
-> Useful information that users should know, even when skimming content.
+
 
