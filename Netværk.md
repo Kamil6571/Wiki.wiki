@@ -52,9 +52,9 @@ IPv6 Konfiguration
 I løbet af undervisningen fik vi mulighed for at arbejde med enheder fra Cisco, hvilket var en meget værdifuld oplevelse.
 
 1. Studium teorii:
-Gennemgang af grundlæggende netværkskoncepter, TCP/IP-protokoller, OSI- og TCP/IP-modellerne.
-Forståelse af Cisco-arkitekturen, herunder Cisco's lagdelte model.
-Indsigt i Cisco-enheder såsom routere og switche samt i Cisco IOS-operativsystemet.
+- Gennemgang af grundlæggende netværkskoncepter, TCP/IP-protokoller, OSI- og TCP/IP-modellerne.
+- Forståelse af Cisco-arkitekturen, herunder Cisco's lagdelte model.
+- Indsigt i Cisco-enheder såsom routere og switche samt i Cisco IOS-operativsystemet.
 2. Konfiguration af grundlæggende funktioner:
 Evnen til at konfigurere IP-adresser på grænseflader.
 Konfiguration af dynamiske routingprotokoller (f.eks. OSPF, EIGRP).
