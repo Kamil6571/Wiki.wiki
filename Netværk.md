@@ -25,6 +25,11 @@ Det første trin i undervisningen var fysisk tilslutning af kabler til switcher 
 
 ![konfiguracja](https://github.com/Kamil6571/Wiki/assets/118271721/6f4ed9e8-0f6c-4027-ab61-d8118cf40098)
 
+## Switchkonfiguration 
+
+![switch](https://github.com/Kamil6571/Wiki/assets/118271721/0883f8bb-0ba9-4801-a760-d9681d4cf1bc)
+
+
 
 ## IP-konfiguration
 En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker.
