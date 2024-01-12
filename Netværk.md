@@ -21,11 +21,11 @@ Under de seneste netværksundervisninger havde jeg muligheden for at dykke ned i
 ## Tilslutning af kabler til Switch og Routere
 Det første trin i undervisningen var fysisk tilslutning af kabler til switcher og routere. Jeg blev fortrolig med forskellige typer kabler, såsom Ethernet, og korrekt tilslutning af dem til enhedernes porte. Der blev lagt vægt på korrekt sikring af forbindelser for at undgå problemer med løse forbindelser.
 
-## Routerkonfiguration
+Routerkonfiguration
 
 ![konfiguracja](https://github.com/Kamil6571/Wiki/assets/118271721/6f4ed9e8-0f6c-4027-ab61-d8118cf40098)
 
-## Switchkonfiguration 
+Switchkonfiguration 
 
 ![switch](https://github.com/Kamil6571/Wiki/assets/118271721/0883f8bb-0ba9-4801-a760-d9681d4cf1bc)
 
@@ -34,12 +34,12 @@ Det første trin i undervisningen var fysisk tilslutning af kabler til switcher 
 ## IP-konfiguration
 En anden vigtig lektion omhandlede konfiguration af IP-adresser. Som en del af praktikken lærte jeg at tildele IP-adresser til individuelle porte på switcher og routere. Forskellige adresser blev anvendt, og der blev drøftet emner relateret til subnetmasker. 
 
-## IPv4 Konfiguration
+IPv4 Konfiguration
 
 ![ipv4](https://github.com/Kamil6571/Wiki/assets/118271721/8a3e25cf-0524-45ec-874c-59e71bbab393)
 
 
-## IPv6 Konfiguration
+IPv6 Konfiguration
 
 ![ipv6](https://github.com/Kamil6571/Wiki/assets/118271721/1e2fa8a5-2ca6-4800-b6f3-e1dc98bd095f)
 
