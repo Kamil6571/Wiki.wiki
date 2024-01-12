@@ -29,6 +29,10 @@ Switchkonfiguration
 
 ![switch](https://github.com/Kamil6571/Wiki/assets/118271721/0883f8bb-0ba9-4801-a760-d9681d4cf1bc)
 
+## VLAN Konfiguration
+
+![vlan1](https://github.com/Kamil6571/Wiki/assets/118271721/396970f0-cd7f-4f11-a646-4481167d62fa)
+![vlan2](https://github.com/Kamil6571/Wiki/assets/118271721/7ce9cd9e-f4d0-4806-80f9-7551e7fc7197)
 
 
 ## IP-konfiguration
