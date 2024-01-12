@@ -18,7 +18,7 @@
 ## Introduktion
 Under de seneste netværksundervisninger havde jeg muligheden for at dykke ned i de praktiske aspekter af arbejdet med fysiske switcher og routere. Her er en kort beskrivelse af, hvad jeg opnåede.
 
-## Tilslutning af kabler til switch og routere
+## Tilslutning af kabler til Switch og Routere
 Det første trin i undervisningen var fysisk tilslutning af kabler til switcher og routere. Jeg blev fortrolig med forskellige typer kabler, såsom Ethernet, og korrekt tilslutning af dem til enhedernes porte. Der blev lagt vægt på korrekt sikring af forbindelser for at undgå problemer med løse forbindelser.
 
 ## IP-konfiguration
